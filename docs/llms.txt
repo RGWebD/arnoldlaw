@@ -1,0 +1,44 @@
+# Arnold Law
+> Arnold Law is a Green Cove Springs, Florida law firm established in 1973, across the street from the Clay County Courthouse. Attorneys Jim Arnold and Jimmy Arnold handle criminal defense, DUI, family law, probate, estate planning and real estate for Clay, Duval and St. Johns counties.
+
+Design preview by RGWebD (not the official site). Official site: https://www.arnoldlawyers.com/
+
+## Contact
+- Address: 718 N Orange Ave, Green Cove Springs, FL 32043 (across the street from the Clay County Courthouse)
+- Phone: (904) 284-5618 (also (904) 264-3627); fax (904) 284-5937
+- Email (as published on their site): arnoldlawyers@gmail.com
+- Hours: Monday–Friday 8:30 AM–5:30 PM; Saturday–Sunday closed
+- Google rating: 4.5 from 132 reviews
+- Google Maps: https://www.google.com/maps/place/Arnold+Law/@30.001887,-81.684437,17z/data=!4m6!3m5!1s0x88e5d0a5c7a7cd1d:0x573f52f41b65a769!8m2!3d30.001887!4d-81.684437!16s%2Fg%2F1tpn3cwb
+
+## Attorneys
+- Jim Arnold (L.J. Arnold III), Founder · Managing Partner. Admitted to The Florida Bar 1973 (Bar #154474). University of Florida College of Law (1972). Handles: Family law, Real estate law, Estate planning.
+- Jimmy Arnold (L.J. Arnold IV), Partner. Admitted to The Florida Bar 2010 (Bar #76825). Florida Coastal School of Law (2009). Handles: Criminal defense, DUI, Probate.
+
+## Practice areas
+- Criminal defense: Assault & battery, Burglary & theft, Domestic violence, Drug offenses & trafficking, Drug paraphernalia, Expungement, Hit and run, Juvenile offenses, Probation violation, Sex crimes, Suspended license, Traffic infractions, Violating a restraining order, Weapons offenses, Manslaughter & murder defense
+- DUI / BUI: DUI, BUI (boating under the influence), Florida drunk driving laws, Suspended license, Traffic infractions, Payment plans (as published on their site)
+- Family law: Divorce, contested & uncontested, Alimony, Child custody & timesharing, Child support, Modifications of orders, Paternity, Adoption, Name change, Prenuptial agreements, Relocation, Separation, Mediation, Gray divorce, Domestic violence injunctions
+- Probate & estates: Last will and testament, Living trust, Irrevocable trust, Living will, Power of attorney, Lady bird deed, Land trust, Special needs trust, Gun trust, Medicaid planning, Elder law & guardianship, Probate, Trust administration, Digital assets & cryptocurrency
+- Real estate: Home purchases, Title & closings, Title insurance, Mail-away closings, Foreclosure defense, Evictions, Real estate disputes
+- Also listed on their site: Personal injury, Slip and fall accidents, Medical malpractice, Workers' compensation
+
+## Facts
+- Established 1973 (firm site); slogan "Weathering legal storms since 1973"
+- Serves Clay, Duval and St. Johns counties (their site also mentions Putnam)
+- Office or phone consultations; first consultation advertised as free
+- Criminal fees generally flat fee; payment plans may be accepted (their FAQ). Family matters: retainer with hourly rate.
+- Older footer on their site also lists Jacksonville and St. Augustine addresses; not confirmed, may be out of date.
+
+## Pages
+- [Home](https://rgwebd.github.io/arnoldlaw/)
+- [Practice Areas](https://rgwebd.github.io/arnoldlaw/practice-areas.html)
+- [Attorneys](https://rgwebd.github.io/arnoldlaw/attorneys.html)
+- [The Office](https://rgwebd.github.io/arnoldlaw/about.html)
+- [Reviews](https://rgwebd.github.io/arnoldlaw/reviews.html)
+- [FAQ](https://rgwebd.github.io/arnoldlaw/faq.html)
+- [Contact](https://rgwebd.github.io/arnoldlaw/contact.html)
+
+## Notice
+- The hiring of a lawyer is an important decision that should not be based solely upon advertisements. Before you decide, ask us to send you free written information about our qualifications and experience.
+- This website is general information, not legal advice. Contacting Arnold Law through this site does not create an attorney-client relationship. Please don't send confidential information until an attorney has agreed to represent you.
