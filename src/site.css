@@ -327,3 +327,16 @@ fieldset{border:0;padding:0;margin:0 0 18px}legend{font:700 12px var(--mono);let
  .hero-bg img{transform:none}.tk-in{animation:none}.ticker{overflow-x:auto}
  .boot{display:none!important}
 }
+.stampers{grid-template-columns:repeat(4,minmax(0,1fr))}.stamper .src{white-space:normal;line-height:1.25;text-align:center}
+@media (max-width:640px){
+ .stampers{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .hero{padding:0 0 56px;display:block}
+ .hero-bg{position:relative;height:auto;aspect-ratio:4/3.2;overflow:hidden}
+ .hero-bg img{object-position:58% 50%}
+ .hero-shade{inset:0 0 auto 0;height:calc(100vw*0.8);background:linear-gradient(180deg,rgba(15,28,46,.25),rgba(15,28,46,0) 40%,rgba(15,28,46,1) 100%)}
+ .hero-in{margin-top:-34px}
+ .hero-cap{display:block;position:absolute;right:10px;top:8px;bottom:auto;font-size:10px;max-width:70%;text-align:right;text-shadow:0 1px 3px #000}
+ .dk-list li:nth-child(n+7):not(.more){display:none}
+}
+.dc-addr{flex-wrap:nowrap}.dc-addr a{flex:1;min-width:0}
+@media (max-width:640px){.hero-cap{display:none}}

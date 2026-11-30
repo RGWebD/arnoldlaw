@@ -131,7 +131,7 @@ def docket():
         items=''.join(f'<li>{E(x)}</li>' for x in p['items'][:9])
         more=len(p['items'])-9
         panels+=f'''<div class="dk-p" role="tabpanel" id="dk-p-{p["id"]}" aria-labelledby="dk-t-{p["id"]}"{"" if i==0 else " hidden"}>
-<p class="dk-cap"><span>In re:</span> {E(p["caption"].replace("In re: ",""))}</p><div class="dk-g"><div><p class="dk-lead">{E(p["lead"])}</p><ul class="dk-list">{items}{f"<li class=more><a href=practice-areas.html#{p['id']}>+{more} more</a></li>" if more>0 else ""}</ul></div>
+<p class="dk-cap"><span>In re:</span> {E(p["caption"].replace("In re: ",""))}</p><div class="dk-g"><div><p class="dk-lead">{E(p["lead"])}</p><ul class="dk-list">{items}<li class=more><a href=practice-areas.html#{p["id"]}>See all {len(p["items"])} matters</a></li></ul></div>
 <aside class="dk-side"><p class="dk-who"><span>Attorney</span>{who}</p><div class="dk-q"><p class="q">“{E(p["q"])}”</p><p>{E(p["a"])}</p>{chip("Their website FAQ")}</div><a class="btn sm" href="practice-areas.html#{p["id"]}">{I["arrow"]}<span>{E(p["tab"])} details</span></a></aside></div></div>'''
     return f'''<div class="docket rv"><div class="dk-head" aria-hidden="true"><span>In the matter of</span><span>Case type ▾</span></div><div class="dk-tabs" role="tablist" aria-label="Choose a practice area">{tabs}</div>{panels}<p class="dk-foot">Matters as listed on arnoldlawyers.com · Use ← → to move between case types</p></div>'''
 # ---------- pages ----------
