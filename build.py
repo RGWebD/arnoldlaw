@@ -211,7 +211,7 @@ def faq():
 def contact():
     mats=[p['tab'] for p in PRACTICE]+['Something else']
     cnty=COUNTIES+['Putnam','Other']
-    t=phero('Contact','Contact the office',f'Call {PHONE} or {PHONE2}, Monday to Friday 8:30 to 5:30, or stop by {STREET}.','wait','Contact','Open','G')+f'''
+    t=phero('Contact','Contact the office',f'Call {PHONE} or {PHONE2}, Monday to Friday 8:30 to 5:30, or stop by {STREET}.','wait','Contact','On file','G')+f'''
 <section class="sec"><div class="wrap ct-g">
 <div class="ct-info"><div class="ct-card rv"><h2>Visit &amp; call</h2>{status()}<dl><div><dt>Address</dt><dd><a href="{DIRS}" target="_blank" rel="noopener">{ADDR}</a><br><small>Across the street from the Clay County Courthouse</small></dd></div><div><dt>Phone</dt><dd><a href="{TEL}">{PHONE}</a> · <a href="{TEL2}">{PHONE2}</a></dd></div><div><dt>Fax</dt><dd>{FAX}</dd></div><div><dt>Email</dt><dd><a href="mailto:{EMAIL}">{EMAIL}</a> <small>(as published on their site)</small></dd></div><div><dt>Hours</dt><dd>Monday–Friday 8:30 AM – 5:30 PM<br>Saturday &amp; Sunday closed</dd></div><div><dt>Serving</dt><dd>Clay, Duval and St. Johns counties. Their site also mentions Putnam County residents.</dd></div></dl>
 <div class="ctas">{btn_call()}<a class="btn ghost" href="{DIRS}" target="_blank" rel="noopener">{I["pin"]}<span>Directions</span></a></div></div>
