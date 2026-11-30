@@ -31,7 +31,7 @@ async def run():
         await ctx.add_init_script("try{sessionStorage.setItem('al_rise','1')}catch(e){}")
         for pg in PAGES:
           page=await ctx.new_page(); errs=[]
-          page.on('console',lambda m: errs.append(m.text) if m.type=='error' and 'google' not in m.text.lower() and 'maps' not in m.text.lower() else None)
+          page.on('console',lambda m: errs.append(m.text) if m.type=='error' and 'google' not in m.text.lower() and 'maps' not in m.text.lower() and not (pg.startswith('nope') and '404' in m.text) else None)
           page.on('pageerror',lambda e: errs.append(str(e)))
           await page.goto(BASE+pg,wait_until='domcontentloaded',timeout=60000); await page.wait_for_timeout(1500)
           y=0
@@ -39,6 +39,7 @@ async def run():
             await page.evaluate(f'window.scrollTo(0,{y})'); await page.wait_for_timeout(110); y+=500
           await page.wait_for_timeout(2800)
           r=await page.evaluate(JS)
+          if pg.startswith('nope'): r['is404']=await page.evaluate('!!document.querySelector(".obj") && [...document.images].every(i=>i.naturalWidth>0)')
           if pg=='index.html' and rm=='no-preference':
             await page.evaluate('document.querySelector(".docket").scrollIntoView({block:"center"})'); await page.wait_for_timeout(300)
             await page.click('#dk-t-estate'); await page.wait_for_timeout(500)
@@ -90,6 +91,7 @@ async def run():
       if 'binder' in r and not (r['binder'][0]==1 and 'B' in r['binder'][1] and r['binder'][2]): iss.append(f"binder {r['binder']}")
       if 'egg' in r and not r['egg']: iss.append('egg')
       if 'menu' in r and r['menu']!='visible': iss.append('menu')
+      if 'is404' in r and not r['is404']: iss.append('404 page broken')
       if 'form' in r and not r['form']: iss.append('form')
       bad+=bool(iss)
       print(f"{r['page']:20} {r['w']} {r['rm']:13} h={r['h']:6} ld={r['ld']} {'OK' if not iss else iss}")

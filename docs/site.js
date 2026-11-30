@@ -35,7 +35,7 @@ $$('.binder').forEach(b=>{const pages=$$('.bpage',b),cap=$('.b-cap',b),stk=$('.b
  const show=i=>{pages.forEach((p,j)=>{p.classList.toggle('on',i===j)});const p=pages[i];if(!RM){p.classList.remove('in');void p.offsetWidth;p.classList.add('in');stamp.classList.remove('thump');void stamp.offsetWidth;stamp.classList.add('thump')}
   const L=String.fromCharCode(65+i);stk.textContent=L;cap.textContent=`Exhibit ${L} of ${pages.length}`;cur=i};
  const sel=tabs($('.b-tabs',b),show);
- $('.b-next',b).addEventListener('click',()=>sel((cur+1)%pages.length));$('.b-prev',b).addEventListener('click',()=>sel((cur-1+pages.length)%pages.length));
+ const stop=()=>{if(timer){clearInterval(timer);timer=null}};$('.b-next',b).addEventListener('click',()=>{stop();sel((cur+1)%pages.length)});$('.b-prev',b).addEventListener('click',()=>{stop();sel((cur-1+pages.length)%pages.length)});$$('[role=tab]',b).forEach(t=>t.addEventListener('click',stop));b.addEventListener('pointerdown',stop);
  setTimeout(()=>pages.forEach(p=>$$('img',p).forEach(im=>im.loading='eager')),1500);
  if(!RM){b.addEventListener('mouseenter',()=>hover=true);b.addEventListener('mouseleave',()=>hover=false);b.addEventListener('focusin',()=>hover=true);b.addEventListener('focusout',()=>hover=false);
   new IntersectionObserver(es=>vis=es[0].isIntersecting).observe(b);timer=setInterval(()=>{if(!hover&&vis&&!document.hidden){const tb=$$('[role=tab]',b);const k=(cur+1)%pages.length;tb.forEach((t,j)=>{t.setAttribute('aria-selected',j===k);t.tabIndex=j===k?0:-1;document.getElementById(t.getAttribute('aria-controls')).hidden=j!==k});show(k)}},5200)}
