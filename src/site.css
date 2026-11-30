@@ -340,3 +340,6 @@ fieldset{border:0;padding:0;margin:0 0 18px}legend{font:700 12px var(--mono);let
 }
 .dc-addr{flex-wrap:nowrap}.dc-addr a{flex:1;min-width:0}
 @media (max-width:640px){.hero-cap{display:none}}
+.phero,.phero{background:linear-gradient(180deg,var(--navy),#132640)}
+.phero .pleat{inset:0}
+@media (max-width:1000px){.phero{background:linear-gradient(180deg,var(--navy),#132640)}}

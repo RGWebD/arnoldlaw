@@ -195,7 +195,7 @@ def about():
 def reviews():
     t=phero('On the record','Client statements','What clients have written about the firm, quoted exactly. Long reviews that Google shortens end in “…”.','chouse','Reviews','Sworn','E',ctas=False)+f'''
 <section class="sec"><div class="wrap rvw-top"><div class="seal rv"><div class="seal-in"><b>{RATING}</b>{stars()}<span>{COUNT} Google reviews</span></div></div><div><h2>Rated {RATING} out of 5 on Google.</h2><p>From {COUNT} reviews on the firm's Google Business Profile. Read every review, good and bad, on Google.</p><a class="btn" href="{GMAPS}" target="_blank" rel="noopener">{I["star"]}<span>See all reviews on Google</span></a></div></div></section>
-<section class="sec sec-tx"><div class="wrap">{sec_h("Google reviews","Statements from clients.")}<div class="tx-g">{"".join(transcript(*r) for r in REVIEWS)}</div>
+<section class="sec sec-tx"><div class="wrap">{sec_h("Google reviews","Statements from clients.")}<div class="tx-g two">{"".join(transcript(*r) for r in REVIEWS)}</div>
 <div class="snips rv">{"".join(f'<p><span>“{E(s)}”</span><small>Google review excerpt</small></p>' for s in SNIPPETS)}</div>
 {sec_h("From their website","Testimonials published by the firm.")}<div class="tx-g two">{"".join(transcript(n,org,txt,"From their website") for n,org,txt in SITE_T)}</div><p class="fine">{REVIEW_NOTE}</p></div></section>
 {cta_band("Ready to add your matter to the docket?","Call the office or start an intake sheet.","SWORN")}'''
