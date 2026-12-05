@@ -55,4 +55,23 @@ const form=$('#intake');if(form){form.addEventListener('submit',e=>{e.preventDef
  const t=$('.ticket',form);$('.t-body',t).textContent=body;t.hidden=false;t.scrollIntoView({behavior:RM?'auto':'smooth',block:'nearest'})});form._build=()=>form.requestSubmit()}
 /* easter egg: type "objection" */
 let buf='';addEventListener('keydown',e=>{if(e.target.closest&&e.target.closest('input,textarea'))return;buf=(buf+(e.key||'').toLowerCase()).slice(-9);if(buf==='objection'){buf='';const d=document.createElement('div');d.className='egg';d.setAttribute('role','status');d.innerHTML='<b>Overruled.</b>Call the office · <a href="tel:+19042845618">(904) 284-5618</a>';document.body.appendChild(d);setTimeout(()=>d.remove(),4000)}});
+/* WEB-17: practice dropdown (hover/focus via CSS; click + Esc + outside click via JS) */
+$$('.dd').forEach(dd=>{const b=$('.dd-btn',dd);const set=o=>{dd.classList.toggle('open',o);b.setAttribute('aria-expanded',o);if(!o){dd.classList.add('shut');setTimeout(()=>dd.classList.remove('shut'),0)}};
+ b.addEventListener('click',e=>{e.stopPropagation();set(!dd.classList.contains('open'))});
+ dd.addEventListener('mouseenter',()=>b.setAttribute('aria-expanded','true'));dd.addEventListener('mouseleave',()=>{if(!dd.classList.contains('open'))b.setAttribute('aria-expanded','false')});
+ addEventListener('keydown',e=>{if(e.key==='Escape'&&(dd.classList.contains('open')||dd.contains(document.activeElement))){set(false);dd.classList.add('shut');b.focus();const un=()=>{dd.classList.remove('shut');dd.removeEventListener('mouseleave',un)};dd.addEventListener('mouseleave',un);setTimeout(()=>{if(!dd.matches(':hover'))dd.classList.remove('shut')},50)}});
+ document.addEventListener('click',e=>{if(!dd.contains(e.target)&&dd.classList.contains('open'))set(false)})});
+/* mobile menu accordion */
+$$('.acc').forEach(a=>{const p=document.getElementById(a.getAttribute('aria-controls'));a.addEventListener('click',()=>{const o=a.getAttribute('aria-expanded')!=='true';a.setAttribute('aria-expanded',o);p.hidden=!o})});
+/* current page in the "in this file" list */
+$$('.ar-file a').forEach(a=>{if(a.href===location.href.split('#')[0])a.setAttribute('aria-current','page')});
+/* on-this-page highlight */
+const tocL=$$('.ar-toc a');if(tocL.length&&'IntersectionObserver' in window){const map=new Map(tocL.map(a=>[decodeURIComponent(a.hash.slice(1)),a]));const tio=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){tocL.forEach(x=>x.classList.remove('on'));const a=map.get(e.target.id);if(a)a.classList.add('on')}}),{rootMargin:'-20% 0px -70% 0px'});map.forEach((a,id)=>{const h=document.getElementById(id);if(h)tio.observe(h)})}
+/* legal library: card-catalog search with highlights */
+const lq=$('#libq');if(lq){const lis=$$('.catalog li'),drs=$$('.drawer'),cnt=$('.lib-count'),empty=$('.lib-empty'),chips=$$('.lib-chips button');lis.forEach(li=>{const a=$('a',li);a.dataset.t=a.textContent});
+ const esc=s=>s.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');
+ const run=()=>{const q=lq.value.trim().toLowerCase();let n=0;lis.forEach(li=>{const a=$('a',li);const hit=!q||li.dataset.q.includes(q);li.hidden=!hit;if(hit)n++;a.innerHTML='';const t=a.dataset.t;if(q&&hit){const re=new RegExp('('+esc(q)+')','ig');a.innerHTML=t.replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c])).replace(re,'<mark>$1</mark>')}else a.textContent=t});
+  drs.forEach(d=>{const vis=$$('li',d).filter(li=>!li.hidden).length,any=vis>0;const dn=$('.dr-n',d);if(dn){dn.dataset.n=dn.dataset.n||dn.textContent;dn.textContent=q?vis+' of '+dn.dataset.n:dn.dataset.n};d.classList.toggle('none',!any);$$('.cat-sub',d).forEach(cs=>cs.hidden=!$$('li',cs).some(li=>!li.hidden))});cnt.textContent=n+(n===1?' card':' cards');empty.hidden=n>0;chips.forEach(c=>c.setAttribute('aria-pressed',c.dataset.q.toLowerCase()===q))};
+ lq.addEventListener('input',run);chips.forEach(c=>c.addEventListener('click',()=>{lq.value=lq.value.toLowerCase()===c.dataset.q.toLowerCase()?'':c.dataset.q;run();lq.focus()}));
+ const u=new URLSearchParams(location.search).get('q');if(u){lq.value=u;run()}}
 })();

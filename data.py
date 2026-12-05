@@ -41,11 +41,11 @@ ATT={
  'jim':{'name':'Jim Arnold','legal':'L.J. Arnold III','bar':'154474','admitted':'1973','school':'University of Florida College of Law (1972)','role':'Founder · Managing Partner',
    'areas':['Family law','Real estate law','Estate planning'],
    'facts':[('Admitted to The Florida Bar','May 1, 1973','Florida Bar directory'),('Law school','University of Florida, 1972','Florida Bar directory'),('Also studied at','The Citadel','From their site'),('Founded','Arnold Law, 1973','From their site'),('Community','Founding member, Clay County Bar Association','From their site'),('Public service','Has served as Green Cove Springs City Attorney','From their site')],
-   'bio':'Jim started Arnold Law in 1973, the same year he was admitted to The Florida Bar. Their site describes him as a founding member of the Clay County Bar Association who has served as Green Cove Springs City Attorney, and says he "brings common sense to his legal counsel."'},
+   'bio':'Jim started Arnold Law in 1973, the same year he was admitted to The Florida Bar. He is a founding member of the Clay County Bar Association, has served as Green Cove Springs City Attorney, and brings common sense to his legal counsel.'},
  'jimmy':{'name':'Jimmy Arnold','legal':'L.J. Arnold IV','bar':'76825','admitted':'2010','school':'Florida Coastal School of Law (2009)','role':'Partner',
    'areas':['Criminal defense','DUI','Probate'],
    'facts':[('Admitted to The Florida Bar','April 16, 2010','Florida Bar directory'),('Law school','Florida Coastal School of Law, 2009','Florida Bar directory'),('Firm position','Partner','Florida Bar directory')],
-   'bio':'Jimmy is the second generation at Arnold Law. He handles the firm\'s criminal defense, DUI and probate matters, and he signs the firm\'s payment-plan letter on their site as "J. Arnold IV, Esq."'},
+   'bio':'Jimmy is the second generation at Arnold Law. He handles the firm\'s criminal defense, DUI and probate matters, and provides free consultations in person or over the phone for people charged with, or under investigation for, criminal offenses.'},
 }
 # docket selector + practice page. Lists are the matters named on arnoldlawyers.com
 PRACTICE=[
@@ -54,8 +54,8 @@ PRACTICE=[
   'items':['Assault & battery','Burglary & theft','Domestic violence','Drug offenses & trafficking','Drug paraphernalia','Expungement','Hit and run','Juvenile offenses','Probation violation','Sex crimes','Suspended license','Traffic infractions','Violating a restraining order','Weapons offenses','Manslaughter & murder defense'],
   'q':'What rights do I have after an arrest?','a':'You are entitled to rights guaranteed under the constitution of the United States and the bill of rights. The arresting officer may go over your rights in the Miranda warning. These rights include the right to an attorney, right to remain silent and right to a trial by jury.'},
  {'id':'dui','tab':'DUI / BUI','caption':'In re: A DUI or BUI arrest','who':'jimmy','photo':'flags',
-  'lead':'DUI and boating-under-the-influence charges move on tight deadlines. Their site lists DUI and BUI defense, Florida drunk-driving law and suspended licenses.',
-  'items':['DUI','BUI (boating under the influence)','Florida drunk driving laws','Suspended license','Traffic infractions','Payment plans (as published on their site)'],
+  'lead':'DUI and boating-under-the-influence charges move on tight deadlines. The firm handles DUI and BUI defense, Florida drunk-driving charges and suspended licenses.',
+  'items':['DUI','BUI (boating under the influence)','Florida drunk driving laws','Suspended license','Traffic infractions','Payment plans'],
   'q':'How much are your fees?','a':'Criminal law fees are generally done on a flat fee basis. The amount of the fee depends on the level of felony or misdemeanor you are accused of committing and the complexity of the case. All fees are reasonable and payment plans may be accepted.'},
  {'id':'family','tab':'Family law','caption':'In re: The marriage or family of You','who':'jim','photo':'shake',
   'lead':'Divorce, custody and support matters, contested or not. Jim Arnold handles the firm\'s family law work.',
@@ -66,7 +66,7 @@ PRACTICE=[
   'items':['Last will and testament','Living trust','Irrevocable trust','Living will','Power of attorney','Lady bird deed','Land trust','Special needs trust','Gun trust','Medicaid planning','Elder law & guardianship','Probate','Trust administration','Digital assets & cryptocurrency'],
   'q':'Do I need a will?','a':'No you do not need a will. However, it is highly advisable that everyone have a last will and testament because Florida law changes from time to time and you would not want the Florida Legislature determining how your estate assets are divided upon your loved ones.'},
  {'id':'realestate','tab':'Real estate','caption':'In re: The property at your address','who':'jim','photo':'portico',
-  'lead':'Closings, title and real estate disputes. Jim Arnold handles the firm\'s real estate law, and their site describes a real estate department.',
+  'lead':'Closings, title and real estate disputes. Jim Arnold handles the firm\'s real estate law, backed by a real estate department for closings.',
   'items':['Home purchases','Title & closings','Title insurance','Mail-away closings','Foreclosure defense','Evictions','Real estate disputes'],
   'q':'Do I need to attend the closing?','a':'Normally if you live in the vicinity you would want to attend the closing although, it is not mandatory. We also do mail away closing on a routine basis and we can handle the closing for you by simply having you pre-sign the documents.'},
 ]
@@ -80,7 +80,10 @@ REVIEWS=[
 ]
 SNIPPETS=['Both Jim and his staff were very professional and handled my situation quickly.','10/10 service that Jimmy dude is a real one super honest and helpful.']
 SITE_T=[('Patrick Fields, CPA','Duval Fields CPA Group, PA','The Arnold\'s are honest, reliable, and experienced. They have a great reputation and can back it.'),
-        ('Dan Pasky, JD','Mc Glinchey Stafford PLLC','I highly recommend Arnold Law. Friendly and capable attorneys.')]
+        ('Dan Pasky, JD','Mc Glinchey Stafford PLLC','I highly recommend Arnold Law. Friendly and capable attorneys.'),
+        ('Dr. Geoffrey L. Risley Sr., MD','Cardiothoracic & Vascular Surgical','Friendly, knowledgeable & expeditious. Five Stars.'),
+        ('James D.','','Great criminal defense attorneys who knows the law inside and out. I highly recommend Arnold Law when it comes to criminal matters.'),
+        ('Max Moody','President, Max Fire Protection, LLC','I am a local business owner in Jacksonville area and Arnold Law has played a critical part in developing the contractual structure for my business. Because of Arnold Law, I feel confident moving forward knowing that all areas of my business are protected. Furthermore, Arnold Law has been a huge help with the estate of my grandfather. With hard work and dedication, we settled the case with very few headaches. I was very pleased with time frame it was completed in and was always kept abreast of what was transpiring. I really appreciate you helping me to grow my business as well as taking care of my personal matters. Thank you!')]
 FAQ={
  'Criminal defense':[
   ('What rights do I have after an arrest?',PRACTICE[0]['a']),
@@ -106,4 +109,4 @@ FAQ={
 }
 DISCLAIMER='The hiring of a lawyer is an important decision that should not be based solely upon advertisements. Before you decide, ask us to send you free written information about our qualifications and experience.'
 NOT_ADVICE='This website is general information, not legal advice. Contacting Arnold Law through this site does not create an attorney-client relationship. Please don\'t send confidential information until an attorney has agreed to represent you.'
-REVIEW_NOTE='Reviews reflect individual clients\' experiences. Every matter is different, and no attorney can guarantee an outcome.'
+REVIEW_NOTE='Reviews reflect individual clients\' experiences. Every matter is different, and no attorney can guarantee an outcome. Prospective clients may not obtain the same or similar results.'

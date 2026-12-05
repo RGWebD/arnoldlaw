@@ -1,12 +1,12 @@
 # Arnold Law
 > Arnold Law is a Green Cove Springs, Florida law firm established in 1973, across the street from the Clay County Courthouse. Attorneys Jim Arnold and Jimmy Arnold handle criminal defense, DUI, family law, probate, estate planning and real estate for Clay, Duval and St. Johns counties.
 
-Design preview by RGWebD (not the official site). Official site: https://www.arnoldlawyers.com/
+Design preview by RGWebD (not the official site).
 
 ## Contact
 - Address: 718 N Orange Ave, Green Cove Springs, FL 32043 (across the street from the Clay County Courthouse)
 - Phone: (904) 284-5618 (also (904) 264-3627); fax (904) 284-5937
-- Email (as published on their site): arnoldlawyers@gmail.com
+- Email: arnoldlawyers@gmail.com
 - Hours: Monday–Friday 8:30 AM–5:30 PM; Saturday–Sunday closed
 - Google rating: 4.5 from 132 reviews
 - Google Maps: https://www.google.com/maps/place/Arnold+Law/@30.001887,-81.684437,17z/data=!4m6!3m5!1s0x88e5d0a5c7a7cd1d:0x573f52f41b65a769!8m2!3d30.001887!4d-81.684437!16s%2Fg%2F1tpn3cwb
@@ -17,18 +17,17 @@ Design preview by RGWebD (not the official site). Official site: https://www.arn
 
 ## Practice areas
 - Criminal defense: Assault & battery, Burglary & theft, Domestic violence, Drug offenses & trafficking, Drug paraphernalia, Expungement, Hit and run, Juvenile offenses, Probation violation, Sex crimes, Suspended license, Traffic infractions, Violating a restraining order, Weapons offenses, Manslaughter & murder defense
-- DUI / BUI: DUI, BUI (boating under the influence), Florida drunk driving laws, Suspended license, Traffic infractions, Payment plans (as published on their site)
+- DUI / BUI: DUI, BUI (boating under the influence), Florida drunk driving laws, Suspended license, Traffic infractions, Payment plans
 - Family law: Divorce, contested & uncontested, Alimony, Child custody & timesharing, Child support, Modifications of orders, Paternity, Adoption, Name change, Prenuptial agreements, Relocation, Separation, Mediation, Gray divorce, Domestic violence injunctions
 - Probate & estates: Last will and testament, Living trust, Irrevocable trust, Living will, Power of attorney, Lady bird deed, Land trust, Special needs trust, Gun trust, Medicaid planning, Elder law & guardianship, Probate, Trust administration, Digital assets & cryptocurrency
 - Real estate: Home purchases, Title & closings, Title insurance, Mail-away closings, Foreclosure defense, Evictions, Real estate disputes
-- Also listed on their site: Personal injury, Slip and fall accidents, Medical malpractice, Workers' compensation
+- Injury & accidents: Personal injury, Slip and fall accidents, Medical malpractice, Workers' compensation
 
 ## Facts
-- Established 1973 (firm site); slogan "Weathering legal storms since 1973"
-- Serves Clay, Duval and St. Johns counties (their site also mentions Putnam)
-- Office or phone consultations; first consultation advertised as free
-- Criminal fees generally flat fee; payment plans may be accepted (their FAQ). Family matters: retainer with hourly rate.
-- Older footer on their site also lists Jacksonville and St. Augustine addresses; not confirmed, may be out of date.
+- Established 1973; slogan "Weathering legal storms since 1973"
+- Represents Clay, St. Johns, Duval and Putnam County residents; assists Florida residents statewide
+- Office or phone consultations; first consultation is free
+- Criminal fees generally flat fee; payment plans may be accepted (payment plans on criminal cases through Lending USA). Family matters: retainer with hourly rate.
 
 ## Pages
 - [Home](https://rgwebd.github.io/arnoldlaw/)
@@ -37,7 +36,96 @@ Design preview by RGWebD (not the official site). Official site: https://www.arn
 - [The Office](https://rgwebd.github.io/arnoldlaw/about.html)
 - [Reviews](https://rgwebd.github.io/arnoldlaw/reviews.html)
 - [FAQ](https://rgwebd.github.io/arnoldlaw/faq.html)
+- [Library](https://rgwebd.github.io/arnoldlaw/library.html)
 - [Contact](https://rgwebd.github.io/arnoldlaw/contact.html)
+- [Payment plans](https://rgwebd.github.io/arnoldlaw/payment-plans.html)
+- [Legal notices](https://rgwebd.github.io/arnoldlaw/legal.html)
+
+## Criminal defense library (24 pages)
+- [Criminal defense overview](https://rgwebd.github.io/arnoldlaw/criminal-law/index.html): Juvenile, misdemeanor and felony charges in Clay, Duval and St. Johns counties, from DUI and drug offenses to violent and sex crimes. Jimmy Arnold handles the firm's criminal defense work.
+- [Assault](https://rgwebd.github.io/arnoldlaw/criminal-law/assault.html): What counts as assault in Florida, simple versus aggravated assault, related charges, and what the prosecution has to prove.
+- [Battery](https://rgwebd.github.io/arnoldlaw/criminal-law/battery.html): The elements of a battery charge, reasonable force, simple, domestic and felony battery under Florida law, and common defenses.
+- [Domestic violence](https://rgwebd.github.io/arnoldlaw/criminal-law/domestic-violence.html): Acts that count as domestic violence, penalties and collateral consequences, protection orders, police duties and defense strategies.
+- [Violating a restraining order](https://rgwebd.github.io/arnoldlaw/criminal-law/violating-a-restraining-order.html): What a restraining order is, what the prosecutor must prove, actions that amount to a violation, the penalties and possible defenses.
+- [Child abuse](https://rgwebd.github.io/arnoldlaw/criminal-law/child-abuse.html): How Florida defines child abuse under Section 827.03, what the State must prove, what happens when abuse is suspected, and neglect defenses.
+- [Murder & manslaughter](https://rgwebd.github.io/arnoldlaw/criminal-law/murder-manslaughter.html): Homicide, murder and manslaughter under Florida law: first-, second- and third-degree murder and how each is sentenced.
+- [Weapons offenses](https://rgwebd.github.io/arnoldlaw/criminal-law/weapons-offenses.html): Types of weapons offenses in Florida, the 10/20/Life statute, and how the “Stand Your Ground” law relates to self-defense.
+- [Drug offenses](https://rgwebd.github.io/arnoldlaw/criminal-law/drug-offenses.html): Possession, distribution, cultivation and paraphernalia charges, how Florida classifies controlled substances, and marijuana law.
+- [Drug trafficking](https://rgwebd.github.io/arnoldlaw/criminal-law/drug-trafficking.html): Florida Statute 893.135 and trafficking thresholds for cannabis, cocaine, GHB, heroin, hydrocodone, MDMA and other substances.
+- [Drug paraphernalia](https://rgwebd.github.io/arnoldlaw/criminal-law/drug-paraphernalia.html): How possession of drug paraphernalia is determined, the penalties if convicted, and defenses when drugs and paraphernalia are found together.
+- [DUI](https://rgwebd.github.io/arnoldlaw/criminal-law/dui.html): DUI under Florida law: the 0.08 per se limit, refusing a breath, blood or urine test, zero tolerance for drivers under 21, and penalties by offense.
+- [Florida drunk driving laws](https://rgwebd.github.io/arnoldlaw/criminal-law/florida-drunk-driving-laws.html): Implied consent, the administrative hearing process, hardship licenses, and penalties for first through fourth DUI offenses in Florida.
+- [Hit and run](https://rgwebd.github.io/arnoldlaw/criminal-law/hit-and-run.html): A driver's statutory duties after a crash, hit and run penalties for injuries and property damage, restitution, and defenses.
+- [Suspended license](https://rgwebd.github.io/arnoldlaw/criminal-law/suspended-license.html): The offenses that lead to a Florida driver's license suspension and the remedies available to get back on the road.
+- [Traffic infractions](https://rgwebd.github.io/arnoldlaw/criminal-law/traffic-infractions.html): The kinds of traffic violations in Florida and the consequences a ticket or citation can carry.
+- [Burglary & theft](https://rgwebd.github.io/arnoldlaw/criminal-law/burglary-theft.html): How Florida defines burglary and theft, the defenses that may apply, and the penalties each charge can carry.
+- [Grand theft auto](https://rgwebd.github.io/arnoldlaw/criminal-law/grand-theft-auto.html): What the State must prove for grand theft auto, how a stolen vehicle's value is found, the penalties, and defending the charge.
+- [Disorderly conduct & public intoxication](https://rgwebd.github.io/arnoldlaw/criminal-law/disorderly-conduct.html): The legal definition of disorderly conduct and public intoxication, the penalties, and First Amendment and self-defense issues.
+- [Sex crimes](https://rgwebd.github.io/arnoldlaw/criminal-law/sex-crimes.html): Sex crime charges in Florida, the penalties and registration that can follow, and free consultations in person or by phone with Jimmy Arnold.
+- [Sexual assault](https://rgwebd.github.io/arnoldlaw/criminal-law/sexual-assault.html): Sexual assault charges in Florida: penalties and sentencing, legal defenses, sex offender registration, the statute of limitations and plea bargains.
+- [Juvenile offenses](https://rgwebd.github.io/arnoldlaw/criminal-law/juvenile-offenses.html): How Florida's juvenile justice process works, juvenile sentencing, and the direct file rule that can send a case to adult court.
+- [Probation violation](https://rgwebd.github.io/arnoldlaw/criminal-law/probation-violation.html): Types of probation violations in Florida, what happens at a violation hearing, the consequences, and possible defenses.
+- [Expungement](https://rgwebd.github.io/arnoldlaw/criminal-law/expungement.html): What expungement and record sealing are, the benefits, when you still must disclose a record, and who is eligible in Florida.
+- [Criminal law tips](https://rgwebd.github.io/arnoldlaw/criminal-law/criminal-law-tips.html): The typical criminal process in Florida, what makes an arrest legal, Miranda rights, and how long the State has to file charges.
+
+## Family law library (14 pages)
+- [Family law overview](https://rgwebd.github.io/arnoldlaw/family-law/index.html): Divorce, custody and timesharing, support, adoption, prenuptial agreements and name changes. Jim Arnold handles the firm's family law work.
+- [Divorce](https://rgwebd.github.io/arnoldlaw/family-law/divorce.html): Questions to ask before you decide to divorce, and the different types of divorce available in Florida.
+- [Getting divorced?](https://rgwebd.github.io/arnoldlaw/family-law/getting-divorced.html): What research says about jobs and divorce rates, and where to get help when you are thinking about divorce in Florida.
+- [Divorce guide: spousal support](https://rgwebd.github.io/arnoldlaw/family-law/divorce-guide-spousal-support.html): Spousal support (alimony) tips for anyone contemplating divorce in Florida, and where to get advice.
+- [Separation or divorce](https://rgwebd.github.io/arnoldlaw/family-law/separation.html): Separation versus divorce in Florida: what each one means and how to think about which is right for you.
+- [Gray divorce](https://rgwebd.github.io/arnoldlaw/family-law/gray-divorce.html): “Gray divorce,” the ending of marriages of more than 20 years, and the issues it raises for older Floridians.
+- [Divorce mediation](https://rgwebd.github.io/arnoldlaw/family-law/mediation.html): What divorce mediation is and how it can benefit you and your children while keeping costs down.
+- [Prenuptial agreements](https://rgwebd.github.io/arnoldlaw/family-law/prenuptial-agreements.html): What a prenuptial agreement is, what it can do, and whether you should have one before you marry.
+- [Child custody](https://rgwebd.github.io/arnoldlaw/family-law/child-custody.html): Florida timesharing (custody) laws, how custody is decided, how a parenting plan is made and the factors the court examines.
+- [Child support](https://rgwebd.github.io/arnoldlaw/family-law/child-support.html): Why child support is ordered, how to request a change, what counts as a significant change, and raising or lowering payments.
+- [Modifications of orders](https://rgwebd.github.io/arnoldlaw/family-law/modifications.html): Common reasons parents seek to modify a timesharing agreement or parenting order in Florida.
+- [Relocation](https://rgwebd.github.io/arnoldlaw/family-law/relocation.html): Florida's 50-mile relocation rule, how the court decides whether a move is acceptable, and how to oppose a relocation.
+- [Alimony](https://rgwebd.github.io/arnoldlaw/family-law/alimony.html): Why Florida law provides for alimony, how much may be paid, and who decides the amount.
+- [Adoption](https://rgwebd.github.io/arnoldlaw/family-law/adoption.html): Who can adopt in Florida, including single parents, what happens during the adoption process, and what a home study covers.
+- [Name change](https://rgwebd.github.io/arnoldlaw/family-law/name-change.html): Reasons adults and parents seek a legal name change in Florida, and how the process works.
+
+## Probate & estate planning library (27 pages)
+- [Probate & estate planning overview](https://rgwebd.github.io/arnoldlaw/estate-planning/index.html): Wills, trusts, powers of attorney, Medicaid planning, guardianship and probate. Jim Arnold handles estate planning and Jimmy Arnold handles probate.
+- [Estate planning](https://rgwebd.github.io/arnoldlaw/estate-planning/estate-planning.html): The benefits of estate planning, the core Florida estate planning documents, estate tax basics and how probate fits in.
+- [8 estate planning documents you need](https://rgwebd.github.io/arnoldlaw/estate-planning/8-estate-planning-documents.html): Eight estate planning documents every adult in Florida should know about, with a brief explanation of each.
+- [Last will and testament](https://rgwebd.github.io/arnoldlaw/estate-planning/last-will-and-testament.html): Probate and probate assets, what a last will and testament does, and the role of a personal representative.
+- [Living trust](https://rgwebd.github.io/arnoldlaw/estate-planning/living-trust.html): What a living trust is, who needs one, how to set up a revocable trust, and how it differs from a will.
+- [Irrevocable trust](https://rgwebd.github.io/arnoldlaw/estate-planning/irrevocable-trust.html): How an irrevocable trust works in Florida, execution requirements, modification and dissolution, benefits and insurance trusts.
+- [Special needs trust](https://rgwebd.github.io/arnoldlaw/estate-planning/special-needs-trust.html): What a special needs trust is, when one is needed, the types available, ABLE accounts and a trustee's responsibilities.
+- [Gun trust](https://rgwebd.github.io/arnoldlaw/estate-planning/gun-trust.html): How gun trusts work in Florida, their benefits, avoiding probate, crossing state lines and prohibited persons.
+- [Land trust](https://rgwebd.github.io/arnoldlaw/estate-planning/land-trust.html): How a Florida land trust works, how to set one up, the advantages and disadvantages, and choosing a trustee.
+- [Living will](https://rgwebd.github.io/arnoldlaw/estate-planning/living-will.html): What a living will is, Florida's requirements, what to consider before writing one and what it should contain.
+- [Power of attorney](https://rgwebd.github.io/arnoldlaw/estate-planning/power-of-attorney.html): What a power of attorney is, the legal requirements, choosing your agent, and an agent's duties and limits in Florida.
+- [Lady bird deed](https://rgwebd.github.io/arnoldlaw/estate-planning/lady-bird-deed.html): What a lady bird (enhanced life estate) deed is, how it differs from a regular deed, and how it can avoid probate.
+- [Probate](https://rgwebd.github.io/arnoldlaw/estate-planning/probate.html): What probate is, the forms of Florida probate proceedings, filing the will, and probate versus non-probate assets.
+- [The probate process](https://rgwebd.github.io/arnoldlaw/estate-planning/probate-process.html): The nature of the probate process in Florida, the steps involved and how long it usually takes.
+- [How to avoid probate](https://rgwebd.github.io/arnoldlaw/estate-planning/how-to-avoid-probate.html): Ways to avoid probate in Florida: beneficiary designations, joint tenancy, lady bird deeds and revocable living trusts.
+- [Before hiring a probate attorney](https://rgwebd.github.io/arnoldlaw/estate-planning/hiring-a-probate-attorney.html): Practical steps after a loved one dies, from death certificates and funeral home issues to gathering documents and reading the will.
+- [Trust administration](https://rgwebd.github.io/arnoldlaw/estate-planning/trust-administration.html): What trust administration involves in Florida, a trustee's checklist and duties, reasonable trustee fees and the notice of trust.
+- [Settlement support](https://rgwebd.github.io/arnoldlaw/estate-planning/settlement-support.html): Settlement agreements in probate, court approval and guardianship rules, wrongful death estates and liability for a loved one's debts.
+- [Elder law & guardianship](https://rgwebd.github.io/arnoldlaw/estate-planning/elder-law-guardianship.html): Florida's guardianship statute, who can serve as guardian, how incapacity is determined, and alternatives to guardianship.
+- [Medicaid planning](https://rgwebd.github.io/arnoldlaw/estate-planning/medicaid-planning.html): Medicaid planning programs in Florida, the look-back period and penalties, Medicare versus Medicaid, and common myths.
+- [Estate & inheritance tax](https://rgwebd.github.io/arnoldlaw/estate-planning/estate-inheritance-tax.html): Estate and inheritance taxes for Floridians, federal estate tax, valuing a taxable estate and gifting strategies.
+- [Inheritance and estate tax laws](https://rgwebd.github.io/arnoldlaw/estate-planning/inheritance-and-estate-tax.html): How inheritance and estate taxes work, what Florida residents may owe, and planning for out-of-state property.
+- [Digital assets](https://rgwebd.github.io/arnoldlaw/estate-planning/digital-assets.html): What digital assets are, who a fiduciary is, why to include them in your plan, and Florida's Fiduciary Access to Digital Assets Act.
+- [Cryptocurrency & estate planning](https://rgwebd.github.io/arnoldlaw/estate-planning/cryptocurrency.html): Cryptocurrency in a Florida estate plan: valuation and volatility, planning techniques and access for your heirs.
+- [Estate planning for same-sex couples](https://rgwebd.github.io/arnoldlaw/estate-planning/same-sex-couples.html): Estate planning for same-sex couples in Florida: the important documents and techniques to consider.
+- [Estate planning changes for 2022](https://rgwebd.github.io/arnoldlaw/estate-planning/changes-for-2022.html): Estate planning changes for 2022: the federal estate and gift tax exemption, the annual gift exclusion and RMD rules.
+- [Estate planning terms](https://rgwebd.github.io/arnoldlaw/estate-planning/estate-planning-terms.html): A glossary of the key legal terms used in Florida estate planning, from beneficiary and codicil to trustee.
+- [Title insurance](https://rgwebd.github.io/arnoldlaw/estate-planning/title-insurance.html): The basics of title insurance, what a bad title is, common title defects, the types of policies and how they work.
+
+## Real estate law library (4 pages)
+- [Real estate law overview](https://rgwebd.github.io/arnoldlaw/real-estate-law/index.html): Home purchases, title and closings (including mail-away closings), title insurance and foreclosure defense. Jim Arnold handles the firm's real estate law.
+- [Home purchase](https://rgwebd.github.io/arnoldlaw/real-estate-law/home-purchase.html): Why you may want a lawyer when you buy a home, how a lawyer helps, and notes on the real estate purchase agreement.
+- [Real estate title & closings](https://rgwebd.github.io/arnoldlaw/real-estate-law/title-closings.html): How real estate title and closings work in Florida, from contract and title search to closing documents and disbursement.
+- [Foreclosure defense](https://rgwebd.github.io/arnoldlaw/real-estate-law/foreclosure-defense.html): What foreclosure defense is and what a foreclosure defense attorney can do if you have fallen behind on your mortgage.
+- [The foreclosure process](https://rgwebd.github.io/arnoldlaw/real-estate-law/foreclosure-process.html): What foreclosure is, the Florida foreclosure procedure, what happens along the way and what can be done to avoid it.
+
+## Injury & accidents library (2 pages)
+- [Injury & accidents overview](https://rgwebd.github.io/arnoldlaw/injury/index.html): Personal injury, medical malpractice and workers' compensation questions. Call the office to talk through what happened.
+- [Medical malpractice](https://rgwebd.github.io/arnoldlaw/injury/medical-malpractice.html): What medical malpractice is, misdiagnosis and delayed diagnosis, and the types of diagnosis errors.
+- [Workers' compensation](https://rgwebd.github.io/arnoldlaw/injury/workers-compensation.html): When an injured worker may have a claim beyond workers' compensation, and injuries that worsen over time.
 
 ## Notice
 - The hiring of a lawyer is an important decision that should not be based solely upon advertisements. Before you decide, ask us to send you free written information about our qualifications and experience.
