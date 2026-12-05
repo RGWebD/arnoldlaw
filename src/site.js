@@ -55,11 +55,13 @@ const form=$('#intake');if(form){form.addEventListener('submit',e=>{e.preventDef
  const t=$('.ticket',form);$('.t-body',t).textContent=body;t.hidden=false;t.scrollIntoView({behavior:RM?'auto':'smooth',block:'nearest'})});form._build=()=>form.requestSubmit()}
 /* easter egg: type "objection" */
 let buf='';addEventListener('keydown',e=>{if(e.target.closest&&e.target.closest('input,textarea'))return;buf=(buf+(e.key||'').toLowerCase()).slice(-9);if(buf==='objection'){buf='';const d=document.createElement('div');d.className='egg';d.setAttribute('role','status');d.innerHTML='<b>Overruled.</b>Call the office · <a href="tel:+19042845618">(904) 284-5618</a>';document.body.appendChild(d);setTimeout(()=>d.remove(),4000)}});
-/* WEB-17: practice dropdown (hover/focus via CSS; click + Esc + outside click via JS) */
-$$('.dd').forEach(dd=>{const b=$('.dd-btn',dd);const set=o=>{dd.classList.toggle('open',o);b.setAttribute('aria-expanded',o);if(!o){dd.classList.add('shut');setTimeout(()=>dd.classList.remove('shut'),0)}};
- b.addEventListener('click',e=>{e.stopPropagation();set(!dd.classList.contains('open'))});
- dd.addEventListener('mouseenter',()=>b.setAttribute('aria-expanded','true'));dd.addEventListener('mouseleave',()=>{if(!dd.classList.contains('open'))b.setAttribute('aria-expanded','false')});
- addEventListener('keydown',e=>{if(e.key==='Escape'&&(dd.classList.contains('open')||dd.contains(document.activeElement))){set(false);dd.classList.add('shut');b.focus();const un=()=>{dd.classList.remove('shut');dd.removeEventListener('mouseleave',un)};dd.addEventListener('mouseleave',un);setTimeout(()=>{if(!dd.matches(':hover'))dd.classList.remove('shut')},50)}});
+/* WEB-17: practice dropdown (hover/focus via CSS; click, Esc and outside click via JS) */
+$$('.dd').forEach(dd=>{const b=$('.dd-btn',dd);const set=o=>{dd.classList.toggle('open',o);b.setAttribute('aria-expanded',o);if(o)dd.classList.remove('shut')};
+ b.addEventListener('click',e=>{e.stopPropagation();const o=!dd.classList.contains('open');set(o);if(!o)dd.classList.add('shut')});
+ dd.addEventListener('mouseenter',()=>{dd.classList.remove('shut');b.setAttribute('aria-expanded','true')});
+ dd.addEventListener('mouseleave',()=>{if(!dd.contains(document.activeElement))dd.classList.remove('shut');if(!dd.classList.contains('open'))b.setAttribute('aria-expanded','false')});
+ let escF=false;dd.addEventListener('focusin',e=>{if(escF){escF=false;return}if(e.target.matches(':focus-visible')){dd.classList.remove('shut');b.setAttribute('aria-expanded','true')}});dd.addEventListener('focusout',e=>{if(!dd.contains(e.relatedTarget)){dd.classList.remove('shut');set(false)}});
+ addEventListener('keydown',e=>{if(e.key==='Escape'&&(dd.classList.contains('open')||dd.contains(document.activeElement)||dd.matches(':hover'))){set(false);dd.classList.add('shut');b.setAttribute('aria-expanded','false');if(dd.contains(document.activeElement)&&document.activeElement!==b){escF=true;b.focus()}}});
  document.addEventListener('click',e=>{if(!dd.contains(e.target)&&dd.classList.contains('open'))set(false)})});
 /* mobile menu accordion */
 $$('.acc').forEach(a=>{const p=document.getElementById(a.getAttribute('aria-controls'));a.addEventListener('click',()=>{const o=a.getAttribute('aria-expanded')!=='true';a.setAttribute('aria-expanded',o);p.hidden=!o})});

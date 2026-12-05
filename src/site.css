@@ -353,7 +353,7 @@ fieldset{border:0;padding:0;margin:0 0 18px}legend{font:700 12px var(--mono);let
 .dd-panel{position:absolute;top:calc(100% + 14px);left:50%;transform:translate(-42%,8px);width:min(1120px,94vw);background:var(--paper);color:var(--ink);border-top:4px solid var(--red);box-shadow:0 40px 80px -30px rgba(5,10,20,.65);padding:26px 28px 18px;opacity:0;visibility:hidden;transition:opacity .2s,transform .2s,visibility .2s;z-index:120;
  background-image:linear-gradient(90deg,transparent 0 34px,rgba(179,38,30,.25) 34px 35px,transparent 35px)}
 .dd-panel::before{content:"";position:absolute;left:0;right:0;top:-18px;height:18px}
-.dd:hover .dd-panel,.dd:focus-within .dd-panel,.dd.open .dd-panel{opacity:1;visibility:visible;transform:translate(-42%,0)}
+.dd:hover .dd-panel,.dd:has(:focus-visible) .dd-panel,.dd.open .dd-panel{opacity:1;visibility:visible;transform:translate(-42%,0)}
 .dd.shut .dd-panel{opacity:0!important;visibility:hidden!important}
 .dd-in{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:22px;padding-left:22px}
 .dd-h{display:block;font:500 21px/1.1 var(--disp)!important;color:var(--navy)!important;padding:0 0 10px!important;border-bottom:1px solid #e4dbc2;margin-bottom:8px}
